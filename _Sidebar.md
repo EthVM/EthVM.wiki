@@ -11,4 +11,4 @@
 
 ### Issues
 
-- [FAQ](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
+- [FAQ](https://github.com/enKryptIO/ethvm/wiki/FAQ)
