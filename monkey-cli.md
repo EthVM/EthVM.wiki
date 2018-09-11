@@ -1,5 +1,3 @@
-# monkey-cli
-
 Ethereum utility to generate random transactions that aids in testing.
 
 ## Usage
