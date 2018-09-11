@@ -8,4 +8,8 @@ Welcome!
 
 This is the Wiki for the official EthVM project.
 
+Main entry points:
+
+- [Getting started](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
+
 Sidebar lists all pages.
