@@ -1,1 +1,5 @@
-Welcome to the ethvm wiki!
+Welcome! 
+
+This is the Wiki for the official EthVM project.
+
+Sidebar lists all pages.
