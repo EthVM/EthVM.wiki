@@ -6,7 +6,7 @@
 
 ### Utilities
 
-[monkey-cli](https://github.com/ethereum/go-ethereum/wiki/Contract-Tutorial)
+[monkey-cli](https://github.com/enKryptIO/ethvm/wiki/monkey-cli)
 
 ### Issues
 
