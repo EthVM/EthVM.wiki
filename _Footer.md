@@ -1,5 +1,5 @@
 <div align="center">
-This documentation is licensed under the MIT License (https://opensource.org/licenses/MIT).
+<p>This documentation is licensed under the MIT License (<a href="https://opensource.org/licenses/MIT">https://opensource.org/licenses/MIT</a>)</p>.
 </div>
 
 <br/>
