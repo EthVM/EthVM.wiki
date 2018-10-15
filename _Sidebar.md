@@ -1,6 +1,4 @@
-[Main EthVM Wiki](https://github.com/enKryptIO/ethvm/wiki/)
-
-### Install and build  
+### Install and build
 
 - [Getting Started](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
 
