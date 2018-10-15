@@ -2,15 +2,15 @@ These instructions will provide guidance to have your project up and running on 
 
 ## Prerequisites
 
-### Develop with Go-Ethereum enabled
+### Develop with EthereumJ enabled
 
-This step is optional, as everything is self contained properly in our `docker-compose.yml` file but, If you're planning to work on our [`go-ethereum`](https://github.com/enKryptIO/go-ethereum) fork during development then, we recommend you to clone the project like below (we are using git submodules for `go-ethereum`):
+This step is optional, as everything is self contained properly in our `docker-compose.yml` file but, If you're planning to work on our [`ethereumj`](https://github.com/enKryptIO/ethereumj) fork during development then, we recommend you to clone the project like below (we are using git submodules for `ethereumj`):
 
 ```sh
 $ git clone --recursive https://github.com/enKryptIO/ethvm.git
 ```
 
-Otherwise, if you have already cloned it without specifying --recursive flag, just issue the following command in the terminal (it will fetch everything):
+Otherwise, if you have already cloned it without specifying `--recursive` flag, just issue the following command in the terminal (it will fetch everything):
 
 ```sh
 # in parent ethvm folder
@@ -18,23 +18,7 @@ $ git submodule init
 $ git submodule update
 ```
 
-After everything is cloned, just double check and be sure that `go-ethereum` submodule is tracking properly `master` branch (or whatever one you want to work with).
-
-The last part, is to enable proper building of `geth` image in `docker`. So, comment / uncomment these lines in `docker-compose.yml` file:
-
-```yaml
-
-geth_miner:
-    # image: enkryptio/go-ethereum:latest
-    build:
-      context: ./apps/eth
-
-geth:
-    # image: enkryptio/go-ethereum:latest
-    build:
-      context: ./apps/eth
-
-```
+After everything is cloned, just double check and be sure that `ethereumj` submodule is tracking properly `feature/kafka` branch.
 
 ### Setup a local DNS (or edit /etch/hosts file)
 
