@@ -7,7 +7,6 @@
 ### Utilities
 
 - [monkey-cli](https://github.com/enKryptIO/ethvm/wiki/monkey-cli)
-- [avro](https://github.com/enKryptIO/ethvm/wiki/avro-generate-schemas.sh)
 
 ### Issues
 
