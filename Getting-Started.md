@@ -46,11 +46,9 @@ Another different and classical approach is to edit and add these entries to `/e
 
 ```sh
 127.0.0.1       ethvm.lan
-127.0.0.1       geth.ethvm.lan
 127.0.0.1       mongo.ethvm.lan
 127.0.0.1       ws.ethvm.lan
 127.0.0.1       redis.ethvm.lan
-127.0.0.1       kafka-schema-registry.ethvm.lan
 ```
 
 ## Windows 10 support
@@ -64,7 +62,7 @@ Although, there are some caveats you need to know in order to have a working env
 
 ## Developing
 
-Now that you have done sucessfully the prerequisites steps (yay!), it's time to get your hands dirty. Just make sure you have installed [`docker`](https://docs.docker.com/install/) and [`docker-compose`](https://docs.docker.com/compose/install/) (we are using `18.06.1-ce` and `1.22.0` versions, respectively).
+Now that you have done successfully the prerequisites steps (yay!), it's time to get your hands dirty. Just make sure you have installed [`docker`](https://docs.docker.com/install/) and [`docker-compose`](https://docs.docker.com/compose/install/) (we are using `18.06.1-ce` and `1.22.0` versions, respectively).
 
 In order to bring up the project, issue the following command in the terminal:
 
@@ -101,7 +99,6 @@ $ docker-compose logs -f
 # or you can specify the service name defined in docker-compose to read specific logs
 $ docker-compose logs -f ethvm 
 $ docker-compose logs -f server
-$ docker-compose logs -f geth
 # ... 
 ```
 
