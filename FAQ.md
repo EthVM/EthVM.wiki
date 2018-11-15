@@ -5,3 +5,6 @@
 
 - **Q**: How to save data on external hard drive on Azure?
 - **A**: For now, we don't provide support to these very specific questions. Please, research yourself.
+
+- **Q**: Can I use EthVM to explore blocks in my private network?
+- **A**: Yes! Absolutely, but we're working hard developing and stabilizing features. So there's no straight support to that, once everything is stable enough we will add proper instructions.
