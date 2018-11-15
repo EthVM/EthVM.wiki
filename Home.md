@@ -14,8 +14,7 @@ Main entry points:
 
 - [Overview](https://github.com/enKryptIO/ethvm/wiki/Overview)
 - Getting Started
-  - [Architecture](https://github.com/enKryptIO/ethvm/wiki/Architecture)
-  - [Installation](https://github.com/enKryptIO/ethvm/wiki/Installation)
+  - More information soon...
 - Deployment
   - More information soon...
 - Reference
