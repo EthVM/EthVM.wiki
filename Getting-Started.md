@@ -51,29 +51,17 @@ Now that you have done successfully the prerequisites steps (yay!), it's time to
 In order to bring up the project, issue the following command in the terminal:
 
 ```sh
-$ docker-compose up -d
+$ cd ethvm
+$ ./bin/up-simple.sh
 ```
 
-The very first time you fire this command, it will start building the whole docker images for `ethvm`, `server` and optionally `go-ethereum` (so the boot time will take several minutes and the CPU will start doing heavy work!).
+The very first time you fire this command, it will start building the whole docker images for `ethvm`, `server` (so the boot time will take several minutes and the CPU will start doing heavy work!).
 
 If you want to finish your development session, just write the following:
 
 ```sh
-$ docker-compose stop
+$ ./bin/down.sh
 ```
-
-To delete built docker images:
-
-```sh
-$ docker-compose rm -s
-```
-
-To delete everything:
-
-```sh
-$ docker-compose down -v --remove-orphans --rmi all
-```
-
 And to check logs:
 
 ```sh
@@ -86,4 +74,4 @@ $ docker-compose logs -f server
 # ... 
 ```
 
-As you can see, these are just regular `docker-compose` commands, so, if you have any related questions to this, navigate to the [official documentation](https://docs.docker.com/compose/) as it will cover basic and advanced stuff.
+
