@@ -13,12 +13,9 @@ In this Wiki you will find useful information related to this project:
 Main entry points:
 
 - [Overview](https://github.com/enKryptIO/ethvm/wiki/Overview)
-- Getting Started
-  - More information soon...
-- Deployment
-  - More information soon...
-- Reference
-  - More information soon...
+- [Getting Started](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
+- [Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
+- [Reference](https://github.com/enKryptIO/ethvm/wiki/Reference)
 
 Sidebar lists all pages.
 
