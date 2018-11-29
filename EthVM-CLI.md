@@ -20,8 +20,6 @@ ethvm [OPTIONS] [COMMAND]
 
 ## Commands
 
-EthVM subcommands are: 
-
 * `docker`
 
    Utility that wraps docker / docker-compose commands to spin up a EthVM development environment.
@@ -39,7 +37,7 @@ EthVM subcommands are:
 
    Possible options are:
 
-   * `ethvm docker-build <block-file>`
+   * `ethvm docker-build <image>`
    
 * `monkey`
 
@@ -47,7 +45,12 @@ EthVM subcommands are:
 
     Possible options are:
     
-    * `ethvm monkey`
+    * `ethvm monkey random`
+    * `ethvm monkey deploy`
+    * `ethvm monkey contract-address <txhash>`
+    * `ethvm monkey balance <address>`
+    * `ethvm monkey confirm <txhash>'`
+    * `ethvm monkey exec [contractAddress] [method] [methodArgs...]`
 
 <br>
 
