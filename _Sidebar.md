@@ -8,7 +8,7 @@
 
 ### Utilities
 
-- [monkey-cli](https://github.com/enKryptIO/ethvm/wiki/monkey-cli)
+- [ethvm-cli](https://github.com/enKryptIO/ethvm/wiki/monkey-cli)
 
 ### Issues
 
