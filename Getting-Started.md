@@ -2,6 +2,24 @@ These instructions will provide guidance to have your project up and running on 
 
 ## Prerequisites
 
+### Have Git LFS installed
+
+It is advisable to have `[Git LFS](https://git-lfs.github.com/)` installed on your system as the project is using it for storing test datasets to develop the front-end and to perform e2e testing. Proper instructions are on their main website, but you can issue the following:
+
+Mac OS:
+
+```sh
+$ brew install git-lfs # If you're on Mac OS
+$ git lfs install
+```
+Ubuntu / Debian:
+
+```sh
+$ curl -s https://packagecloud.io/install/repositories/github/git-lfs/script.deb.sh | sudo bash
+$ sudo apt-get install git-lfs
+$ git lfs install
+```
+
 ### Develop with EthereumJ enabled
 
 This step is optional, as everything is self contained properly in our `docker-compose.yml` file but, If you're planning to work on our [`ethereumj`](https://github.com/enKryptIO/ethereumj) fork during development then, we recommend you to clone the project like below (we are using git submodules for `ethereumj`):
