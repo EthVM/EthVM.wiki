@@ -22,26 +22,26 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
 * **`docker`**
 
-   Utility that wraps docker / docker-compose commands to spin up an environment ready to develop locally.
+     Utility that wraps docker / docker-compose commands to spin up an environment ready to develop locally.
 
-   Shortcut: `**d**`
+     Shortcut: `**d**`
 
-   Possible subcommands are:
+     Possible subcommands are:
 
-   * `ethvm docker up [full|simple]`
-   * `ethvm docker down`
-   * `ethvm docker rebuild`
-   * `ethvm docker restart`
+     * `ethvm docker up [full|simple]`
+     * `ethvm docker down`
+     * `ethvm docker rebuild`
+     * `ethvm docker restart`
 
 * **`docker-build`**
    
-   Builds different docker images easily needed by the EthVM project.
+     Builds different docker images easily needed by the EthVM project.
 
-   Shortcut: `**db**`
+     Shortcut: `**db**`
 
-   Possible subcommands are:
+     Possible subcommands are:
 
-   * `ethvm [docker-build|db] <image>`
+     * `ethvm docker-build <image>`
    
 * **`monkey`**
 
