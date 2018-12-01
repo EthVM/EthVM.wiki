@@ -3,10 +3,10 @@
 This reference describes the syntax of the EthVM Command Line Interface (CLI) options and subcommands.
 
 ```
-ethvm [OPTIONS] [COMMAND]
+ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 ```
 
-## Options
+## Global Options
 
 <dl>
   <dt><code>-h, --help</code></dt>
@@ -24,6 +24,8 @@ ethvm [OPTIONS] [COMMAND]
 
    Utility that wraps docker / docker-compose commands to spin up a EthVM development environment.
 
+   Shortcut: `d`
+
    Possible options are:
 
    * `ethvm docker up [full|simple]`
@@ -35,13 +37,17 @@ ethvm [OPTIONS] [COMMAND]
    
    Builds different docker images easily for EthVM project.
 
+   Shortcut: `db`
+
    Possible options are:
 
-   * `ethvm docker-build <image>`
+   * `ethvm [docker-build|db] <image>`
    
 * `monkey`
 
     Utility to generate random transactions to a defined RPC endpoint.
+
+    Shortcut: `m`
 
     Possible options are:
     
@@ -50,7 +56,7 @@ ethvm [OPTIONS] [COMMAND]
     * `ethvm monkey contract-address <txhash>`
     * `ethvm monkey balance <address>`
     * `ethvm monkey confirm <txhash>'`
-    * `ethvm monkey exec [contractAddress] [method] [methodArgs...]`
+    * `ethvm monkey exec [contract-address] [method] [method-args...]`
 
 <br>
 
