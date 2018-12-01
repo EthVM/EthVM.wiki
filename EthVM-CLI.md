@@ -20,7 +20,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
 ## Commands
 
-* `docker`
+* **`docker`**
 
    Utility that wraps docker / docker-compose commands to spin up an environment ready to develop locally.
 
@@ -33,7 +33,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
    * `ethvm docker rebuild`
    * `ethvm docker restart`
 
-* `docker-build`
+* **`docker-build`**
    
    Builds different docker images easily needed by the EthVM project.
 
@@ -43,7 +43,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
    * `ethvm [docker-build|db] <image>`
    
-* `monkey`
+* **`monkey`**
 
     Utility to generate random transactions, token transfer events... to a defined RPC endpoint.
 
