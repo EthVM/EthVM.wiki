@@ -26,7 +26,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
    Shortcut: `**d**`
 
-   Possible options are:
+   Possible subcommands are:
 
    * `ethvm docker up [full|simple]`
    * `ethvm docker down`
@@ -39,7 +39,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
    Shortcut: `**db**`
 
-   Possible options are:
+   Possible subcommands are:
 
    * `ethvm [docker-build|db] <image>`
    
@@ -49,7 +49,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
     Shortcut: `**m**`
 
-    Possible options are:
+    Possible subcommands are:
     
     * `ethvm monkey random`
     * `ethvm monkey deploy`
