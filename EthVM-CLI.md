@@ -24,7 +24,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
    Utility that wraps docker / docker-compose commands to spin up a EthVM development environment.
 
-   Shortcut: `d`
+   Shortcut: `**d**`
 
    Possible options are:
 
@@ -37,7 +37,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
    
    Builds different docker images easily for EthVM project.
 
-   Shortcut: `db`
+   Shortcut: `**db**`
 
    Possible options are:
 
@@ -47,7 +47,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
     Utility to generate random transactions to a defined RPC endpoint.
 
-    Shortcut: `m`
+    Shortcut: `**m**`
 
     Possible options are:
     
