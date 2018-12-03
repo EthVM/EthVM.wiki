@@ -1,15 +1,5 @@
-### Install and build
-
+- [Overview](https://github.com/enKryptIO/ethvm/wiki/Overview)
 - [Getting Started](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
-
-### Configuration
-
-- [Frontend](https://github.com/enKryptIO/ethvm/wiki/Frontend-Configuration)
-
-### Utilities
-
-- [ethvm-cli](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
-
-### Issues
-
+  - [ethvm-cli](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
+  - [Frontend](https://github.com/enKryptIO/ethvm/wiki/Frontend-Configuration)
 - [FAQ](https://github.com/enKryptIO/ethvm/wiki/FAQ)
