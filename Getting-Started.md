@@ -4,7 +4,7 @@ These instructions will provide guidance to have your project up and running on 
 
 ### Have Git LFS installed
 
-It is advisable to have `[Git LFS](https://git-lfs.github.com/)` installed on your system as the project is using it for storing test datasets to develop the `front-end` and to perform `e2e` testing. Proper instructions are on their main website, but you can issue the following:
+It is advisable to have [`Git LFS`](https://git-lfs.github.com/) installed on your system as the project is using it for storing test datasets to develop the `front-end` and to perform `e2e` testing. Proper instructions are on their main website, but you can issue the following:
 
 Mac OS:
 
