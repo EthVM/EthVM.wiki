@@ -1,7 +1,5 @@
 This project uses sub-modules in some of the `apps` folder. It's important to have this into consideration to avoid having issues when sub-modules are not properly initialized.
 
-## Clone the project recursively (or init sub-modules)
-
 If you haven't cloned yet the repository, just type this command:
 
 ```sh
@@ -15,4 +13,5 @@ Otherwise, if you have already cloned it without specifying `--recursive` flag, 
 $ git submodule init
 $ git submodule update
 ```
+
 Also, make sure you are on the right branch for the sub-modules:
