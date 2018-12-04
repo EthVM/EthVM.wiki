@@ -1,25 +1,5 @@
 These instructions will provide guidance to have your project up and running on your local machine for development and testing purposes. 
 
-## Prerequisites
-
-### Have Git LFS installed
-
-It is advisable to have [`Git LFS`](https://git-lfs.github.com/) installed on your system as the project is using it for storing test datasets to develop the `front-end` and to perform `e2e` testing. Proper instructions are on their main website, but you can issue the following:
-
-Mac OS:
-
-```sh
-$ brew install git-lfs
-$ git lfs install
-```
-Ubuntu / Debian:
-
-```sh
-$ curl -s https://packagecloud.io/install/repositories/github/git-lfs/script.deb.sh | sudo bash
-$ sudo apt-get install git-lfs
-$ git lfs install
-```
-
 ### Clone the project recursively (or init submodules)
 
 This project uses submodules (for now) in some of the `apps` folder. So, we recommend you to clone the repository like this:
