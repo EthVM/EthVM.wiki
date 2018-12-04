@@ -13,7 +13,12 @@ In this Wiki you will find useful information related to this project:
 Main entry points:
 
 - [Overview](https://github.com/enKryptIO/ethvm/wiki/Overview)
-- [Getting Started](https://github.com/enKryptIO/ethvm/wiki/Getting-Started)
+- [Architecture Overview](https://github.com/enKryptIO/ethvm/wiki/Architecture-Overview)
+- Getting Started:
+  - [Prerequisites](https://github.com/enKryptIO/ethvm/wiki/Prerequistes)
+  - [Cloning](https://github.com/enKryptIO/ethvm/wiki/Cloning)
+  - [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
+  - [EthVM CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
 - [Reference](https://github.com/enKryptIO/ethvm/wiki/Reference)
 
