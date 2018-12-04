@@ -1,5 +1,3 @@
-# Prerequisites
-
 In order to develop properly on EthVM, follow the instructions below to install required dependencies on your system.
 
 ## Have Git LFS installed
