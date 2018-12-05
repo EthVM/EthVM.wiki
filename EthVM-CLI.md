@@ -24,16 +24,23 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
        * This command stops and removes docker containers, networks, images, and volumes. Use it whenever you want to stop developing on the project.
      * `ethvm docker restart`
        * This command will restart all running docker containers.
+     * `ethvm docker help`
+       * Prints help information.
 
 * **`docker-build`**
    
-     Builds different docker images easily needed by the EthVM project.
+     Builds (and allows to push) different EthVM docker images needed by the EthVM project.
 
      Shortcut: **`db`**
 
      Possible sub-commands are:
 
-     * `ethvm docker-build <image>`
+     * `ethvm docker-build build <image|all>`
+       * Build a docker container specified in <image> argument or build all registered images. To see a list of known images just print help.
+     * `ethvm docker-build push <image|all>`
+       * Push (using registered account) a docker container specified in <image> argument or push all registered images. To see a list of known images just print help.
+     * `ethvm docker-build help`
+       * Prints help information.
    
 * **`monkey`**
 
