@@ -37,4 +37,4 @@ $ sudo apt install jq
 
 # Next
 
-[Clone the repository](https://github.com/enKryptIO/ethvm/wiki/Cloning)
+[Clone the repository →](https://github.com/enKryptIO/ethvm/wiki/Cloning)
