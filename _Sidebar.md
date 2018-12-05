@@ -3,6 +3,7 @@
 - Getting Started:
   - [Prerequisites](https://github.com/enKryptIO/ethvm/wiki/Prerequistes)
   - [Cloning](https://github.com/enKryptIO/ethvm/wiki/Cloning)
+  - [Project structure](https://github.com/enKryptIO/ethvm/wiki/Project-Structure)
   - [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
 - Tools:
   - [EthVM CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
