@@ -55,9 +55,9 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
     * `ethvm monkey deploy`
       * Deploys a new contract (possible values are specified in contracts.json file)
     * `ethvm monkey contract-address <txhash>`
-      * Obtains the contract address for the specified <txhash> (if any)
+      * Obtains the contract address for the specified tx hash (if any)
     * `ethvm monkey balance <address>`
-      * Obtains the balance for the given <address> (if any)
+      * Obtains the balance for the given address (if any)
     * `ethvm monkey confirm <txhash>'`
     * `ethvm monkey exec [contract-address] [method] [method-args...]`
       * Executes the specified smart contract method (no input validation, so make sure you're passing correctly arguments.
