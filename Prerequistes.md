@@ -22,7 +22,7 @@ $ git lfs install
 
 ## Have jq installed
 
-Our EthVM-CLI tool uses the awesome jq to perform lot of different and useful tasks. So, also make sure you [have it installed](https://stedolan.github.io/jq/download/):
+Our [EthVM-CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI) tool uses the awesome jq to perform lot of different and useful tasks. So, also make sure you [have it installed](https://stedolan.github.io/jq/download/):
 
 Mac OS:
 
