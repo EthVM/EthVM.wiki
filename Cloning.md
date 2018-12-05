@@ -22,6 +22,6 @@ $ cd apps/ethereumj
 $ git checkout develop   # or the branch you want to work on
 ```
 
-# Next
+## Next
 
 [Project Structure →](https://github.com/enKryptIO/ethvm/wiki/Project-Structure)
