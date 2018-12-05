@@ -14,4 +14,14 @@ $ git submodule init
 $ git submodule update
 ```
 
-Also, make sure you are on the right branch for the sub-modules:
+Normally the sub-modules are fixed at a particular commit. If you want to stay at the top, make sure you explicitly change to a branch. Just like this:
+
+```sh
+# in parent ethvm folder
+$ cd apps/ethereumj
+$ git checkout develop   # or the branch you want to work on
+```
+
+# Next
+
+[Running EthVM locally](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
