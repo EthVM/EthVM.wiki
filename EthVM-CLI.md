@@ -44,32 +44,64 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
    
 * **`monkey`**
 
-    Utility to generate random transactions, token transfer events... to a defined RPC endpoint. NOTE: This command has not been developed since long time ago (it may need a refactor).
+   Utility to generate random transactions, token transfer events... to a defined RPC endpoint. 
 
-    Shortcut: **`m`**
+   **NOTE**: This command has not been developed since long time, it may need a refactor. All the source code is inside `bin/monkey` folder.
 
-    Possible sub-commands are:
+   Shortcut: **`m`**
+
+   Possible sub-commands are:
     
-    * `ethvm monkey random`
-      * Generates a fixed amount of random txs (regular ones, not internal ones produced by smart contracts)
-    * `ethvm monkey deploy`
-      * Deploys a new contract (possible values are specified in contracts.json file)
-    * `ethvm monkey contract-address <txhash>`
-      * Obtains the contract address for the specified tx hash (if any)
-    * `ethvm monkey balance <address>`
-      * Obtains the balance for the given address (if any)
-    * `ethvm monkey confirm <txhash>'`
-    * `ethvm monkey exec [contract-address] [method] [method-args...]`
-      * Executes the specified smart contract method (no input validation, so make sure you're passing correctly arguments.
+   * `ethvm monkey random`
+     * Generates a fixed amount of random txs (regular ones, not internal ones produced by smart contracts)
+   * `ethvm monkey deploy`
+     * Deploys a new contract (possible values are specified in contracts.json file)
+   * `ethvm monkey contract-address <txhash>`
+     * Obtains the contract address for the specified tx hash (if any)
+   * `ethvm monkey balance <address>`
+     * Obtains the balance for the given address (if any)
+   * `ethvm monkey confirm <txhash>'`
+   * `ethvm monkey exec [contract-address] [method] [method-args...]`
+     * Executes the specified smart contract method (no input validation, so make sure you're passing correctly arguments).
 
 * **`mongo`**
 
+    Utility to operate with MongoDB.
+    
+    Shortcut: **`m`**
+
+    Possible sub-commands are:
+
+    * `ethvm mongo init`
+    * `ethvm mongo bootstrap`
+    * `ethvm mongo create-dump`
+    * `ethvm mongo help`
 
 * **`kafka`**
 
+    Utility to operate with Kafka.
+
+    Shortcut: **`k`**
+
+    Possible sub-commands are:
+
+    * `ethvm kafka init`
+    * `ethvm kafka bootstrap`
+    * `ethvm kafka create-dump`
+    * `ethvm mongo help`
 
 * **`terraform`**
 
+    Utility to operate with Kafka.
+
+    Shortcut: **`tf`**
+
+    Possible sub-commands are:
+
+    * `ethvm terraform install`
+      * Install terraform Prints help information.
+    * `ethvm terraform help`
+      * Prints help information.
 
 * **`version`**
 
