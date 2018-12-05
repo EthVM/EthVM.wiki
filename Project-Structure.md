@@ -23,4 +23,4 @@ Also, there are a couple of different directories, not related itself to any con
 
 ## Next
 
-[Running EthVM locally →](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)                                                                          |
+[Running EthVM locally →](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)                                                                         
