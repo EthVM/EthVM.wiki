@@ -12,7 +12,7 @@ In this Wiki you will find useful information related to this project:
 
 Main entry points:
 
-- [Overview](https://github.com/enKryptIO/ethvm/wiki/Overview)
+- [Overview - What? / Why?](https://github.com/enKryptIO/ethvm/wiki/Overview)
 - [Architecture Overview](https://github.com/enKryptIO/ethvm/wiki/Architecture-Overview)
 - Getting Started:
   - [Prerequisites](https://github.com/enKryptIO/ethvm/wiki/Prerequistes)
