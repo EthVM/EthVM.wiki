@@ -35,6 +35,6 @@ Ubuntu / Debian:
 $ sudo apt install jq
 ```
 
-# Next
+## Next
 
 [Clone the repository →](https://github.com/enKryptIO/ethvm/wiki/Cloning)
