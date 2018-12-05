@@ -15,7 +15,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
      Possible sub-commands are:
 
      * `ethvm docker up [default|full|simple]`
-       * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read (Running EthVM)[https://github.com/enKryptIO/ethvm/wiki/Running-EthVM] page.
+       * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM) page.
      * `ethvm docker start`
        * This command will start stopped docker services.
      * `ethvm docker stop`
