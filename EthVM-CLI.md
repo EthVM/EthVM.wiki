@@ -1,43 +1,37 @@
-This reference describes the syntax of the EthVM Command Line Interface (CLI) options and subcommands.
+This reference describes the syntax of the EthVM CLI (Command Line Interface) sub-commands.
 
 ```
 ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 ```
 
-## Global Options
-
-<dl>
-  <dt><code>-h, --help</code></dt>
-  <dd>Show the help message and exit.</dd>
-  <br>
-  <dt><code>-v, --version</code></dt>
-  <dd>Print version information and exit.</dd>
-</dl>
-
-***
-
 ## Commands
 
 * **`docker`**
 
-     Utility that wraps docker / docker-compose commands to spin up an environment ready to develop locally.
+     Utility that wraps docker / docker-compose commands to spin up an environment ready to be developed locally.
 
-     Shortcut: `**d**`
+     Shortcut: **`d`**
 
-     Possible subcommands are:
+     Possible sub-commands are:
 
-     * `ethvm docker up [full|simple]`
+     * `ethvm docker up [default|full|simple]`
+       * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read (Running EthVM)[https://github.com/enKryptIO/ethvm/wiki/Running-EthVM] page.
+     * `ethvm docker start`
+       * This command will start stopped docker services.
+     * `ethvm docker stop`
+       * This command will stop running docker services.
      * `ethvm docker down`
-     * `ethvm docker rebuild`
+       * This command stops and removes docker containers, networks, images, and volumes. Use it whenever you want to stop developing on the project.
      * `ethvm docker restart`
+       * This command will restart all running docker containers.
 
 * **`docker-build`**
    
      Builds different docker images easily needed by the EthVM project.
 
-     Shortcut: `**db**`
+     Shortcut: **`db`**
 
-     Possible subcommands are:
+     Possible sub-commands are:
 
      * `ethvm docker-build <image>`
    
@@ -45,9 +39,9 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
     Utility to generate random transactions, token transfer events... to a defined RPC endpoint.
 
-    Shortcut: `**m**`
+    Shortcut: **`m`**
 
-    Possible subcommands are:
+    Possible sub-commands are:
     
     * `ethvm monkey random`
     * `ethvm monkey deploy`
