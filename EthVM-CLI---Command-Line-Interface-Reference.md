@@ -1,5 +1,3 @@
-## EthVM Command Line Interface Reference
-
 This reference describes the syntax of the EthVM Command Line Interface (CLI) options and subcommands.
 
 ```
