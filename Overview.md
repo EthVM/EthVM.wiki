@@ -1,8 +1,3 @@
-# Contents
-
-* [What is EthVM?](#what-is-ethvm)
-* [Why EthVM?](#why-ethvm)
-
 ## What is EthVM?
 
 EthVM is an open-source blockchain explorer focused mainly on Ethereum (although other networks will be supported) under the MIT license and written in a mixture of different languages (being those TypeScript, Kotlin and Solidity). 
