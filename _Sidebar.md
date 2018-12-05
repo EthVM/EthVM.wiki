@@ -4,6 +4,7 @@
   - [Prerequisites](https://github.com/enKryptIO/ethvm/wiki/Prerequistes)
   - [Cloning](https://github.com/enKryptIO/ethvm/wiki/Cloning)
   - [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
+- Tools:
   - [EthVM CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
 - [Reference](https://github.com/enKryptIO/ethvm/wiki/Reference)
