@@ -1,11 +1,9 @@
-# EthVM Overview
-
-## Contents
+# Contents
 
 * [What is EthVM?](#what-is-ethvm)
 * [Why EthVM?](#why-ethvm)
 
-### What is EthVM?
+## What is EthVM?
 
 EthVM is an open-source blockchain explorer focused mainly on Ethereum (although other networks will be supported) under the MIT license and written in a mixture of different languages (being those TypeScript, Kotlin and Solidity). 
 
@@ -13,7 +11,7 @@ You can use EthVM as a tool to explore your custom private networks or the exist
 
 Our roadmap includes to develop a highly and useful API on GraphQL using the awesome [NestJS](https://nestjs.com/) framework, add [Pantheon](https://github.com/PegaSysEng/pantheon) support with enterprise capabilities, Machine Learning for detecting fraud and malicious activities on accounts and other useful features yet to be defined ([take a look](https://github.com/enKryptIO/ethvm/projects/1) on our development board).
 
-### Why EthVM?
+## Why EthVM?
 
 Ethereum started as an open, collaborative and very welcoming project initiative that during its fast development has pioneered one of the major revolutions of recent years.
 
