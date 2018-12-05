@@ -44,18 +44,40 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
    
 * **`monkey`**
 
-    Utility to generate random transactions, token transfer events... to a defined RPC endpoint.
+    Utility to generate random transactions, token transfer events... to a defined RPC endpoint. NOTE: This command has not been developed since long time ago (it may need a refactor).
 
     Shortcut: **`m`**
 
     Possible sub-commands are:
     
     * `ethvm monkey random`
+      * Generates a fixed amount of random txs (regular ones, not internal ones produced by smart contracts)
     * `ethvm monkey deploy`
+      * Deploys a new contract (possible values are specified in contracts.json file)
     * `ethvm monkey contract-address <txhash>`
+      * Obtains the contract address for the specified <txhash> (if any)
     * `ethvm monkey balance <address>`
+      * Obtains the balance for the given <address> (if any)
     * `ethvm monkey confirm <txhash>'`
     * `ethvm monkey exec [contract-address] [method] [method-args...]`
+      * Executes the specified smart contract method (no input validation, so make sure you're passing correctly arguments.
+
+* **`mongo`**
+
+
+* **`kafka`**
+
+
+* **`terraform`**
+
+
+* **`version`**
+
+     Prints current version of the tool.
+
+* **`help`**
+     
+     Prints help information
 
 <br>
 
