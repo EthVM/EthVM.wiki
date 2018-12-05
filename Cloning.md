@@ -24,4 +24,4 @@ $ git checkout develop   # or the branch you want to work on
 
 # Next
 
-[Running EthVM locally →](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
+[Project Structure →](https://github.com/enKryptIO/ethvm/wiki/Project-Structure)
