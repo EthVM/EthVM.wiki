@@ -34,6 +34,10 @@ Ubuntu / Debian:
 ```sh
 $ sudo apt install jq
 ```
+## Have Docker and Docker Compose installed
+
+Just make sure you have installed [`docker`](https://docs.docker.com/install/) and [`docker-compose`](https://docs.docker.com/compose/install/). Anything up from `18.06.1-ce` and `1.22.0` versions, respectively, will work.
+
 ### Setup a local DNS (or edit /etc/hosts file)
 
 To expose properly the services in an easy way, we rely on [`docker-compose`](https://docs.docker.com/compose/) and [`traefik`](https://traefik.io/) as a front-end proxy. 
