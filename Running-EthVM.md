@@ -39,6 +39,7 @@ But if you feel adventurous, as previously explained, you can write the followin
 ```sh
 # in parent ethvm folder
 $ ./bin/ethvm.sh docker up
+```
 
 And to finish your development session, just write the following:
 
