@@ -46,10 +46,6 @@ And to finish your development session, just write the following:
 $ ./bin/ethvm.sh docker down
 ```
 
-## Full
-
-This mode is not yet finished. Stay tuned!
-
 ## Next
 
 [Tools - EthVM CLI →](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
