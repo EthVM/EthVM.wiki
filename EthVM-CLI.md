@@ -14,8 +14,8 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
      Possible sub-commands are:
 
-     * `ethvm docker up [default|full|simple]`
-       * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM) page.
+     * `ethvm docker up [default|simple]`
+       * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM) page.
      * `ethvm docker start`
        * This command will start stopped docker services.
      * `ethvm docker stop`
@@ -42,28 +42,6 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
      * `ethvm docker-build help`
        * Prints help information.
    
-* **`monkey`**
-
-   Utility to generate random transactions, token transfer events... to a defined RPC endpoint. 
-
-   **NOTE**: This command has not been developed since long time, it may need a refactor. All the source code is inside `bin/monkey` folder.
-
-   Shortcut: **`m`**
-
-   Possible sub-commands are:
-    
-   * `ethvm monkey random`
-     * Generates a fixed amount of random txs (regular ones, not internal ones produced by smart contracts)
-   * `ethvm monkey deploy`
-     * Deploys a new contract (possible values are specified in contracts.json file)
-   * `ethvm monkey contract-address <txhash>`
-     * Obtains the contract address for the specified tx hash (if any)
-   * `ethvm monkey balance <address>`
-     * Obtains the balance for the given address (if any)
-   * `ethvm monkey confirm <txhash>'`
-   * `ethvm monkey exec [contract-address] [method] [method-args...]`
-     * Executes the specified smart contract method (no input validation, so make sure you're passing correctly arguments).
-
 * **`mongo`**
 
     Utility to operate with MongoDB.
@@ -73,9 +51,13 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
     Possible sub-commands are:
 
     * `ethvm mongo init`
+      * Initializes MongoDB with required components for EthVM.
     * `ethvm mongo bootstrap`
+      * Inserts into MongoDB a dump file with a dataset.
     * `ethvm mongo create-dump`
+      * Creates a MongoDB dump file.
     * `ethvm mongo help`
+      * Print the help information and exit.
 
 * **`kafka`**
 
@@ -85,14 +67,18 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
     Possible sub-commands are:
 
-    * `ethvm kafka init`
-    * `ethvm kafka bootstrap`
-    * `ethvm kafka create-dump`
+    * `ethvm kafka create-topics`
+      * Creates EthVM Kafka topics.
+    * `ethvm kafka list-topics`
+      * List current registered Kafka topics.
+    * `ethvm kafka reset-topics`
+      * Resets registered Kafka topics to have offset 0.
     * `ethvm mongo help`
+      * Print the help information and exit.
 
 * **`terraform`**
 
-    Utility to operate with Kafka.
+    Utility to operate with Terraform (not being used at the moment).
 
     Shortcut: **`tf`**
 
