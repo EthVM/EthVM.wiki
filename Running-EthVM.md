@@ -6,13 +6,12 @@ Also take a look on our [`ethvm.sh` CLI](https://github.com/EthVM/ethvm/wiki/Eth
 
 ## Simple
 
-This mode is suitable for **developing mainly the front-end**. It will deploy the following `docker` services:
+This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 100-130K blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
 
+* Traefik
 * MongoDB
 * API
 * Explorer
-
-*Caveats*: In this mode, our `ethvm.sh` script will auto deploy a fixed data-set of the first 100-130K blocks from Ethereum Main Net. The only missing feature that the front-end will have is that the real time updates are absent (as the data-set is a fixed one). Apart from that, is a good way to having a look on how the explorer looks like.
 
 Issue the following command in the terminal:
 
@@ -21,7 +20,7 @@ Issue the following command in the terminal:
 $ ./bin/ethvm.sh docker up simple
 ```
 
-The very first time you fire this command, it will start building the some needed docker images (so, the boot time will take several minutes, please be patient!).
+The very first time you fire this command, it will start building some needed docker images (so, the boot time will take several minutes, please be patient!).
 
 If you want to finish your development session, just write the following:
 
@@ -31,14 +30,59 @@ $ ./bin/ethvm.sh docker down
 
 ## Default
 
-This mode is the regular one we want to use while we're working on improving the processing engine. As we're working on a better and improved version that soon will be available on develop, we're not documenting this part yet.
+This mode is the regular one you want to use whenever you desire to **improve the processing engine** (i.e: everything that lies under `apps/processing`). 
 
-But if you feel adventurous, as previously explained, you can write the following in the terminal:
+It will deploy the following docker services:
+
+* Traefik - For having access to containers using custom internal domains
+* MongoDB - Where we store processed data
+* API - The API to access our processed data
+* Explorer - The explorer where we can see processed data
+* Zookeeper - Needed by Kafka to run properly
+* Kafka - 
+* Kafka Schema Registry - Where Avro entities are stored
+* Kafka Connect - Where we register our custom processors like our MongoSink, EthTokensList, TokenExchangeRates...
+
+Apart from previous containers, it will spin up a couple of extra ones with handy utilities for working with Kafka mainly:
+
+* Kafka Rest Proxy - This exposes several parts of Kafka to be usable via an API
+* Kafka Connect UI - It displays useful information about Kafka Connect, as long as it display registered sinks / sources.
+* Kafka Topics UI - Displays all current registered topics and what's data have been inserted (useful to double check that everything is working as expected).
+* ZooNavigator API - Exposes an API for Zookeeper
+* ZooNavigator Web - It displays useful information related to Zookeeper
+* KSQL Server - It creates an instance of KSQL Server that will allow you to use KSQL CLI
+* KSQL CLI - If you want to play with some of cool features of KSQL before testing with Kafka Streams, this image will be useful.
+
+**NOTES**: 
+
+1. Keep in mind, that above containers are useful for aiding in development, but not mandatory, so if your are low on resources we recommend to shut down those to save CPU cycles and memory (a simple `docker-compose stop kafka ksql-server...` will be enough, take a list of the names in the `docker-compose.yaml` file).
+2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine (the more the better or at least a minimum of 6Gb will be ideal. If you don't do it, you're risking yourself to saturate your machine).
+
+For starting your session, you can write the following in the terminal:
 
 ```sh
 # in parent ethvm folder
 $ ./bin/ethvm.sh docker up
 ```
+
+The above command will do the following:
+
+1. Initializes Kafka registering EthVM topics
+2. Initalizes MongoDB creating collection with required indexes and a simple replica set with only one node
+3. Builds our Avro models that are inside `apps/processing/avro` subproject
+4. Builds our fat JAR connector that is uploaded to `Kafka Connect`
+5. Register into `Kafka Connect` our sinks / sources
+6. Done!
+
+After everything is setup and no errors has appeared, the next is to start developing. We are using IntelliJ as our main editor for everything related to `apps/processing`. 
+
+As the project is a regular `gradle` multi-project, you can open import in the IDE like the image below:
+
+![](https://ibb.co/M5vRvZP)
+
+After everything is configure you should obtain a proper environment for development:
+
+![](https://ibb.co/0Z9q8SW)
 
 And to finish your development session, just write the following:
 
