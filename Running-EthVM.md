@@ -74,21 +74,52 @@ The above command will do the following:
 5. Register into `Kafka Connect` our sinks / sources
 6. Done!
 
-After everything is setup and no errors has appeared, the next is to start developing. We are using IntelliJ as our main editor for everything related to `apps/processing`. 
+After everything is setup and no errors has appeared, the next is to start developing. We are using `IntelliJ` as our main editor for everything related to `apps/processing`. 
 
 As the project is a regular `gradle` multi-project, you can open import in the IDE like the image below:
 
 ![](https://i.ibb.co/2Y9j9Wc/Screen-Shot-2019-02-14-at-10-47-04.png)
 
-After everything is configure you should obtain a proper environment for development:
+After everything is configure you should obtain a proper environment for development on `apps/processing`:
 
 ![](https://i.ibb.co/1KXZh5p/Screen-Shot-2019-02-14-at-10-46-12.png)
+
+On the other hand, the other part you need is to fill your Kafka topics with data. For doing so, right now we are using `EthereumJ` as our main source (but we are working on a Web3 Source, once that is ready proper instructions will appear here!). 
+
+In the meantime, for using `EthereumJ`, make sure you have already have initialized the `git submodules` as it was mentioned in section cloning.
+
+Second, you only need to open it in your `IntelliJ` like the following:
+
+![](https://i.ibb.co/WzFK4nY/Screen-Shot-2019-02-14-at-11-03-08.png)
+
+And with that you have your `IntelliJ` fully configured to start developing.
+
+In order to run what we usually do is a two step process:
+
+1. We run `EthereumJ` to fetch a concrete number of blocks from Main Net (as is the fastest network)
+2. We run our Processing to process those fetched blocks
+
+**NOTE**: You can run both at the same time, but keep in mind what we mentioned before about having a beefy machine on your hands.
+
+The main class that we use to fetch blocks in `EthereumJ` is called `EthereumKafkaStarter` (also, `EthereumJ` offers a neat feature to stop fetching more blocks if a certain number has been reached, so it's useful to grab a bunch of blocks and later process them).
+
+![](https://i.ibb.co/cQ32CGf/Screen-Shot-2019-02-14-at-11-13-45.png)
+
+As you can see `Intellij` offers you a way to directly run the `main` method, so press Play to fetch the blocks.
+
+Once the block fetching is finished (or while the process is running), you can go to your other `IntelliJ` and run our processors like below:
+
+![](https://i.ibb.co/6rPYj5k/Screen-Shot-2019-02-14-at-11-18-11.png)
+
+After executing the last class, everything will start processing like "crazy". If everything goes well, you will see how your MongoDB instance is being populated with processed data (and double check on the Explorer).
 
 And to finish your development session, just write the following:
 
 ```sh
 $ ./bin/ethvm.sh docker down
 ```
+
+Happy coding!
 
 ## Next
 
