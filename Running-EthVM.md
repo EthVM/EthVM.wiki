@@ -78,11 +78,11 @@ After everything is setup and no errors has appeared, the next is to start devel
 
 As the project is a regular `gradle` multi-project, you can open import in the IDE like the image below:
 
-![](https://ibb.co/M5vRvZP)
+![](https://i.ibb.co/2Y9j9Wc/Screen-Shot-2019-02-14-at-10-47-04.png)
 
 After everything is configure you should obtain a proper environment for development:
 
-![](https://ibb.co/0Z9q8SW)
+![](https://i.ibb.co/1KXZh5p/Screen-Shot-2019-02-14-at-10-46-12.png)
 
 And to finish your development session, just write the following:
 
