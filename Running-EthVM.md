@@ -22,7 +22,20 @@ $ ./bin/ethvm.sh docker up simple
 
 The very first time you fire this command, it will start building some needed docker images (so, the boot time will take several minutes, please be patient!).
 
-If you want to finish your development session, just write the following:
+After a couple of minutes, you can navigate directly to your browser (using your configured domain, by default is `lan`):
+
+```sh
+http://ethvm.lan
+```
+
+A good idea is to keep track of the logs (so you will detect possible issues):
+
+```sh
+$ docker-compose logs -f api
+$ docker-compose logs -f explorer
+```
+
+Whenever you want to finish your development session, just write the following:
 
 ```sh
 $ ./bin/ethvm.sh docker down
