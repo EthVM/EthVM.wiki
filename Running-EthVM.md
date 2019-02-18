@@ -136,4 +136,4 @@ Happy coding!
 
 ## Next
 
-[Tools - EthVM CLI →](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
+[Getting Started - Debugging Kafka →](https://github.com/EthVM/ethvm/wiki/Debugging-Kafka)
