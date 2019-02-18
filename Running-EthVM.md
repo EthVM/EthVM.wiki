@@ -52,19 +52,15 @@ It will deploy the following docker services:
 * API - The API to access our processed data
 * Explorer - The explorer where we can see processed data
 * Zookeeper - Needed by Kafka to run properly
-* Kafka - 
+* Kafka - Streaming processor
 * Kafka Schema Registry - Where Avro entities are stored
 * Kafka Connect - Where we register our custom processors like our MongoSink, EthTokensList, TokenExchangeRates...
 
 Apart from previous containers, it will spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
-* Kafka Rest Proxy - This exposes several parts of Kafka to be usable via an API
-* Kafka Connect UI - It displays useful information about Kafka Connect, as long as it display registered sinks / sources.
-* Kafka Topics UI - Displays all current registered topics and what's data have been inserted (useful to double check that everything is working as expected).
-* ZooNavigator API - Exposes an API for Zookeeper
-* ZooNavigator Web - It displays useful information related to Zookeeper
-* KSQL Server - It creates an instance of KSQL Server that will allow you to use KSQL CLI
-* KSQL CLI - If you want to play with some of cool features of KSQL before testing with Kafka Streams, this image will be useful.
+* Lenses - A complete front-end to inspect, edit and measure the Kafka environment.
+* KSQL Server - It creates an instance of KSQL Server that will allow you to use KSQL CLI.
+* KSQL CLI - If you want to play with some of cool features of KSQL before testing with Kafka Streams, this is your stop.
 
 **NOTES**: 
 
