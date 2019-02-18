@@ -5,6 +5,7 @@
   - [Cloning](https://github.com/enKryptIO/ethvm/wiki/Cloning)
   - [Project structure](https://github.com/enKryptIO/ethvm/wiki/Project-Structure)
   - [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
+  - [Debugging Kafka](https://github.com/enKryptIO/ethvm/wiki/Debugging-Kafka)
 - Tools:
   - [EthVM CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
