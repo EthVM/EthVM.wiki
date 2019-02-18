@@ -5,7 +5,7 @@
   - [Cloning](https://github.com/EthVM/ethvm/wiki/Cloning)
   - [Project structure](https://github.com/EthVM/ethvm/wiki/Project-Structure)
   - [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM)
-  - [Debugging Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
+  - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
   - [EthVM CLI](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/EthVM/ethvm/wiki/Deployment)
