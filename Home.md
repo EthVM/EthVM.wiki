@@ -12,17 +12,18 @@ In this Wiki you will find useful information related to this project:
 
 Main entry points:
 
-- [Overview - What? / Why?](https://github.com/enKryptIO/ethvm/wiki/Overview)
-- [Architecture Overview](https://github.com/enKryptIO/ethvm/wiki/Architecture-Overview)
+- [Overview - What? / Why?](https://github.com/EthVM/ethvm/wiki/Overview)
+- [Architecture Overview](https://github.com/EthVM/ethvm/wiki/Architecture-Overview)
 - Getting Started:
-  - [Prerequisites](https://github.com/enKryptIO/ethvm/wiki/Prerequistes)
-  - [Cloning](https://github.com/enKryptIO/ethvm/wiki/Cloning)
-  - [Project structure](https://github.com/enKryptIO/ethvm/wiki/Project-Structure)
-  - [Running EthVM](https://github.com/enKryptIO/ethvm/wiki/Running-EthVM)
+  - [Prerequisites](https://github.com/EthVM/ethvm/wiki/Prerequistes)
+  - [Cloning](https://github.com/EthVM/ethvm/wiki/Cloning)
+  - [Project structure](https://github.com/EthVM/ethvm/wiki/Project-Structure)
+  - [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM)
+  - [Debugging Kafka](https://github.com/EthVM/ethvm/wiki/Debugging-Kafka)
 - Tools:
-  - [EthVM CLI](https://github.com/enKryptIO/ethvm/wiki/EthVM-CLI)
-- [Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
-- [Reference](https://github.com/enKryptIO/ethvm/wiki/Reference)
+  - [EthVM CLI](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
+- [Deployment](https://github.com/EthVM/ethvm/wiki/Deployment)
+- [Reference](https://github.com/EthVM/ethvm/wiki/Reference)
 
 Sidebar lists all pages.
 
