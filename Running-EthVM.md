@@ -6,12 +6,12 @@ Also take a look on our [`ethvm.sh` CLI](https://github.com/EthVM/ethvm/wiki/Eth
 
 ## Simple
 
-This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 100-130K blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
+This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 1.400.000 million blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
 
-* Traefik
-* MongoDB
-* API
-* Explorer
+* Traefik - For having access to containers using custom internal domains
+* MongoDB - Where we store processed data
+* API - The API to access our processed data
+* Explorer - The explorer where the users can navigate
 
 Issue the following command in the terminal:
 
@@ -54,9 +54,9 @@ It will deploy the following docker services:
 * Zookeeper - Needed by Kafka to run properly
 * Kafka - Streaming processor
 * Kafka Schema Registry - Where Avro entities are stored
-* Kafka Connect - Where we register our custom processors like our MongoSink, EthTokensList, TokenExchangeRates...
+* Kafka Connect - Where we register our custom connectors like our MongoSink, EthTokensList, TokenExchangeRates...
 
-Apart from previous containers, it will spin up a couple of extra ones with handy utilities for working with Kafka mainly:
+Apart, from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
 * Lenses - A complete front-end to inspect, edit and measure the Kafka environment.
 * KSQL Server - It creates an instance of KSQL Server that will allow you to use KSQL CLI.
@@ -64,8 +64,8 @@ Apart from previous containers, it will spin up a couple of extra ones with hand
 
 **NOTES**: 
 
-1. Keep in mind, that above containers are useful for aiding in development, but not mandatory, so if your are low on resources we recommend to shut down those to save CPU cycles and memory (a simple `docker-compose stop kafka ksql-server...` will be enough, take a list of the names in the `docker-compose.yaml` file).
-2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine (the more the better or at least a minimum of 6Gb will be ideal. If you don't do it, you're risking yourself to saturate your machine).
+1. Keep in mind that above containers are useful for aiding in development, but not mandatory, so if your are low on resources we recommend you to save CPU and memory by not launching them.
+2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine (the more the better or at least a minimum of 6Gb. If you don't do it, you're risking yourself to saturate your machine and docker by itself will start shutting down containers).
 
 For starting your session, you can write the following in the terminal:
 
@@ -76,20 +76,20 @@ $ ./bin/ethvm.sh docker up
 
 The above command will do the following:
 
-1. Initializes Kafka registering EthVM topics
-2. Initalizes MongoDB creating collection with required indexes and a simple replica set with only one node
-3. Builds our Avro models that are inside `apps/processing/avro` subproject
-4. Builds our fat JAR connector that is uploaded to `Kafka Connect`
+1. Initialize Kafka and registers EthVM topics
+2. Initialize MongoDB and creates collections with required indexes and a simple replica set with only one node
+3. Builds the Avro models that are inside `apps/processing/avro` sub-project
+4. Builds the fat JAR connector that is uploaded to `Kafka Connect`
 5. Register into `Kafka Connect` our sinks / sources
 6. Done!
 
-After everything is setup and no errors has appeared, the next is to start developing. We are using `IntelliJ` as our main editor for everything related to `apps/processing`. 
+After everything is setup and no errors have appeared, then nirvana is one step away! 
 
-As the project is a regular `gradle` multi-project, you can open import in the IDE like the image below:
+We are using `IntelliJ` as our main editor for everything related to `apps/processing`. As the project is a regular `gradle` multi-project, you can open import in the IDE like the image below:
 
 ![](https://i.ibb.co/2Y9j9Wc/Screen-Shot-2019-02-14-at-10-47-04.png)
 
-After everything is configure you should obtain a proper environment for development on `apps/processing`:
+After everything is configured you should obtain a proper environment for development on `apps/processing`:
 
 ![](https://i.ibb.co/1KXZh5p/Screen-Shot-2019-02-14-at-10-46-12.png)
 
@@ -108,7 +108,7 @@ In order to run what we usually do is a two step process:
 1. We run `EthereumJ` to fetch a concrete number of blocks from Main Net (as is the fastest network)
 2. We run our Processing to process those fetched blocks
 
-**NOTE**: You can run both at the same time, but keep in mind what we mentioned before about having a beefy machine on your hands.
+**NOTE**: You can run both at the same time, but keep in mind what we mentioned before about having a beefy machine at your disposal.
 
 The main class that we use to fetch blocks in `EthereumJ` is called `EthereumKafkaStarter` (also, `EthereumJ` offers a neat feature to stop fetching more blocks if a certain number has been reached, so it's useful to grab a bunch of blocks and later process them).
 
@@ -120,15 +120,15 @@ Once the block fetching is finished (or while the process is running), you can g
 
 ![](https://i.ibb.co/6rPYj5k/Screen-Shot-2019-02-14-at-11-18-11.png)
 
-After executing the last class, everything will start processing like "crazy". If everything goes well, you will see how your MongoDB instance is being populated with processed data (and double check on the Explorer).
+After executing the last class, everything will start processing like "crazy". If everything goes well, you will see how your MongoDB instance is being populated with processed data.
 
-And to finish your development session, just write the following:
+Congratulations! Happy coding!
+
+If you want to finish your development session, just write the following:
 
 ```sh
 $ ./bin/ethvm.sh docker down
 ```
-
-Happy coding!
 
 ## Next
 
