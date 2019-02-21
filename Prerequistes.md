@@ -74,4 +74,4 @@ We recommend you to take a look on the `docker-compose.yaml` file to see all reg
 
 ## Next
 
-[Clone the repository →](https://github.com/enKryptIO/ethvm/wiki/Cloning)
+[Clone the repository →](https://github.com/EthVM/ethvm/wiki/Cloning)
