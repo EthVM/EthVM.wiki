@@ -16,7 +16,6 @@ Main entry points:
 - [Architecture Overview](https://github.com/EthVM/ethvm/wiki/Architecture-Overview)
 - Getting Started:
   - [Prerequisites](https://github.com/EthVM/ethvm/wiki/Prerequistes)
-  - [Cloning](https://github.com/EthVM/ethvm/wiki/Cloning)
   - [Project structure](https://github.com/EthVM/ethvm/wiki/Project-Structure)
   - [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM)
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
