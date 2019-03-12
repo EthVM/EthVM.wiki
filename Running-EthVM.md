@@ -6,7 +6,7 @@ Also take a look on our [`ethvm.sh` CLI](https://github.com/EthVM/ethvm/wiki/Eth
 
 ## Simple
 
-This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 1.400.000 million blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
+This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
 
 * Traefik - For having access to containers using custom internal domains
 * MongoDB - Where we store processed data
