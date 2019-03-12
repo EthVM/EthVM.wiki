@@ -132,4 +132,4 @@ $ ./bin/ethvm.sh docker down
 
 ## Next
 
-[Getting Started - Debugging Kafka →](https://github.com/EthVM/ethvm/wiki/Debugging-Kafka)
+[Getting Started - Inspecting Kafka →](https://github.com/EthVM/ethvm/wiki/Debugging-Kafka)
