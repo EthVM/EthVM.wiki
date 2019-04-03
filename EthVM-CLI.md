@@ -6,7 +6,7 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
 
 ## Commands
 
-* **`docker`**
+* **`docker-run`**
 
      Utility that wraps docker / docker-compose commands to spin up an environment ready to be developed locally.
 
@@ -75,27 +75,6 @@ ethvm [GLOBAL_OPTIONS] [COMMAND] [ARGS...]
       * Resets registered Kafka topics to have offset 0.
     * `ethvm mongo help`
       * Print the help information and exit.
-
-* **`terraform`**
-
-    Utility to operate with Terraform (not being used at the moment).
-
-    Shortcut: **`tf`**
-
-    Possible sub-commands are:
-
-    * `ethvm terraform install`
-      * Install terraform Prints help information.
-    * `ethvm terraform help`
-      * Prints help information.
-
-* **`version`**
-
-     Prints current version of the tool.
-
-* **`help`**
-     
-     Prints help information
 
 <br>
 
