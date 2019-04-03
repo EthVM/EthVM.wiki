@@ -16,8 +16,8 @@ This mode is suitable for **developing mainly the front-end** with a fixed data-
 Issue the following command in the terminal:
 
 ```sh
-# in parent ethvm folder
-$ ./bin/ethvm.sh docker up simple
+# In parent ethvm folder
+$ ./bin/docker-run.sh up simple
 ```
 
 The very first time you fire this command, it will start building some needed docker images (so, the boot time will take several minutes, please be patient!).
@@ -59,19 +59,17 @@ It will deploy the following docker services:
 Apart, from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
 * Lenses - A complete front-end to inspect, edit and measure the Kafka environment.
-* KSQL Server - It creates an instance of KSQL Server that will allow you to use KSQL CLI.
-* KSQL CLI - If you want to play with some of cool features of KSQL before testing with Kafka Streams, this is your stop.
 
 **NOTES**: 
 
-1. Keep in mind that above containers are useful for aiding in development, but not mandatory, so if your are low on resources we recommend you to save CPU and memory by not launching them.
-2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine (the more the better or at least a minimum of 6Gb. If you don't do it, you're risking yourself to saturate your machine and docker by itself will start shutting down containers).
+1. Keep in mind that above container is useful for aiding in development, but not mandatory, so if your are low on resources we recommend you to save CPU and memory by not launching it.
+2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine daemon (the more the better or at least a minimum of `6Gb`. If you don't do it, you're risking yourself to saturate your machine and `docker` by itself will start shutting down containers).
 
 For starting your session, you can write the following in the terminal:
 
 ```sh
 # in parent ethvm folder
-$ ./bin/ethvm.sh docker up
+$ ./bin/docker-run.sh up
 ```
 
 The above command will do the following:
@@ -103,31 +101,12 @@ Second, you only need to open it in your `IntelliJ` like the following:
 
 And with that you have your `IntelliJ` fully configured to start developing.
 
-In order to run what we usually do is a two step process:
-
-1. We run `EthereumJ` to fetch a concrete number of blocks from Main Net (as is the fastest network)
-2. We run our Processing to process those fetched blocks
-
-**NOTE**: You can run both at the same time, but keep in mind what we mentioned before about having a beefy machine at your disposal.
-
-The main class that we use to fetch blocks in `EthereumJ` is called `EthereumKafkaStarter` (also, `EthereumJ` offers a neat feature to stop fetching more blocks if a certain number has been reached, so it's useful to grab a bunch of blocks and later process them).
-
-![](https://i.ibb.co/cQ32CGf/Screen-Shot-2019-02-14-at-11-13-45.png)
-
-As you can see `Intellij` offers you a way to directly run the `main` method, so press Play to fetch the blocks.
-
-Once the block fetching is finished (or while the process is running), you can go to your other `IntelliJ` and run our processors like below:
-
-![](https://i.ibb.co/6rPYj5k/Screen-Shot-2019-02-14-at-11-18-11.png)
-
-After executing the last class, everything will start processing like "crazy". If everything goes well, you will see how your MongoDB instance is being populated with processed data.
-
 Congratulations! Happy coding!
 
 If you want to finish your development session, just write the following:
 
 ```sh
-$ ./bin/ethvm.sh docker down
+$ ./bin/docker-run.sh down
 ```
 
 ## Next
