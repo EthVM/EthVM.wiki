@@ -52,7 +52,7 @@ Another different and classical approach is to edit and add these entries to `/e
 ```sh
 # These two are mandatory
 127.0.0.1       ethvm.lan        # Explorer
-127.0.0.1       api.ethvm.lan     # API
+127.0.0.1       api.ethvm.lan    # API
 ```
 
 Also, if you want to have extra entries, you can extend the hosts entries with:
