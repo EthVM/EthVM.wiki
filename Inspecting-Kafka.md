@@ -1,4 +1,4 @@
-When you are starting with Kafka, sometimes, it's very "difficult" to understand what's going on below the surface. In our case, what we showcase to the Explorer front-end is the result of processing with Kafka Streams among other components.
+When you are starting with Kafka, sometimes, it's very "difficult" to understand what's going on below the surface. In our case, what we showcase to the Explorer front-end is the result of processing Ethereum blockchain with Kafka Streams.
 
 To aid in debugging with this particular part, specially whenever you're working with the **processing** code, we have added support to well known Kafka management front-ends and utilities.
 
@@ -45,7 +45,7 @@ To use it, first just proceed to bring up the processing environment first:
 
 ```sh
 # Parent ethvm folder
-$ bin/ethvm.sh docker up
+$ bin/docker-run.sh up
 ```
 
 Wait a couple of minutes to end and after that:
@@ -56,10 +56,6 @@ $ docker-compose up -d lenses
 ```
 
 If everything goes well, you can navigate to `http://localhost:9991` and be greeted with the login screen (the user is `admin` and the password `admin`).
-
-# KSQL
-
-To be written
 
 ## Next
 
