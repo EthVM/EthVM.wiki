@@ -2,7 +2,7 @@ In order to develop on EthVM, there are two possible ways of launching the envir
 
 Before proceeding, make sure you have the [required dependencies](https://github.com/EthVM/ethvm/wiki/Prerequistes) properly configured. 
 
-Also take a look on our [`ethvm.sh` CLI](https://github.com/EthVM/ethvm/wiki/EthVM-CLI) script as we're going to use it (and if you haven't done it yet, make `bin/` folder runnable with `chmod +x bin/*`).
+Also, take a look on our [CLI scripts](https://github.com/EthVM/ethvm/wiki/EthVM-CLI) as we're going to use it below.
 
 ## Simple
 
