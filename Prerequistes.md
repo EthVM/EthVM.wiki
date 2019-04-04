@@ -1,20 +1,10 @@
 In order to develop properly on EthVM, follow the instructions below to install required dependencies on your system.
 
-## Have AWS CLI installed
+## Have Curl
 
-It is advisable to have [`AWS CLI`](https://github.com/aws/aws-cli/) installed on your system as the project is using it for storing `data-sets` to develop easily the `front-end` without requiring to run full a Ethereum node alongside with Kafka to process data. 
+It is advisable to have [`curl`](https://curl.haxx.se/) installed on your system as the project is using it for downloading  `data-sets` to develop easily the `front-end` without requiring to run full a Ethereum node alongside with Kafka to process data. 
 
-Proper instructions to install this tool are on the [main website](https://github.com/aws/aws-cli/) of the project, but you can write the following on you terminal:
-
-Mac OS / Ubuntu / Debian:
-
-```sh
-$ sudo pip install awscli
-
-# On OS X, if you see an error regarding the version of six that came with distutils in El Capitan, use:
-
-$ sudo pip install awscli --ignore-installed six
-```
+Proper instructions can be found on their website.
 
 ## Have jq installed
 
