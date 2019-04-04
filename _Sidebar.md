@@ -8,4 +8,3 @@
 - Tools:
   - [EthVM CLI](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/EthVM/ethvm/wiki/Deployment)
-- [Reference](https://github.com/EthVM/ethvm/wiki/Reference)
