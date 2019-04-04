@@ -12,14 +12,10 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
 
      * `bin/docker-run.sh up [default|simple]`
        * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM) page.
-     * `bin/docker-run.sh start`
-       * This command will start stopped docker services.
-     * `bin/docker-run.sh stop`
-       * This command will stop running docker services.
      * `bin/docker-run.sh down`
        * This command stops and removes docker containers, networks, images, and volumes. Use it whenever you want to stop developing on the project.
-     * `bin/docker-run.sh restart`
-       * This command will restart all running docker containers.
+     * `bin/docker-run.sh logs <docker image>`
+       * Output logs for specified container (shortcut to `docker-compose logs -f <image>`)
      * `bin/docker-run.sh help`
        * Prints help information.
 
