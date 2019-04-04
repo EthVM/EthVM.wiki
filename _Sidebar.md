@@ -6,5 +6,5 @@
   - [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM)
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
-  - [EthVM CLI](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
+  - [CLI Tools](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
 - [Deployment](https://github.com/EthVM/ethvm/wiki/Deployment)
