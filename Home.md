@@ -21,7 +21,6 @@ Main entry points:
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
   - [CLI Tools](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
-- [Deployment](https://github.com/EthVM/ethvm/wiki/Deployment)
 
 Sidebar lists all pages.
 
