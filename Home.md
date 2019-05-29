@@ -6,7 +6,7 @@
 
 Welcome!
 
-EthVM is a fully Open Source and fully transparent Blockchain Explorer. We're aiming to be a replacement to [Etherscan](http://etherscan.io) which, for now, is closed source.
+EthVM is a fully Open Source and fully transparent Blockchain Explorer. We're aiming to provide a better alternative for Ethereum block explorers out there.
 
 In this Wiki you will find useful information related to this project:
 
