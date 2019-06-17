@@ -31,21 +31,6 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
        * Push (using registered account) a docker container specified in <image> argument or push all registered images. To see a list of known images just print help.
      * `bin/docker-build.sh help`
        * Prints help information.
-   
-* **`mongo.sh`**
-
-    Utility to operate with MongoDB.
-    
-    Possible sub-commands are:
-
-    * `bin/mongo.sh init`
-      * Initializes MongoDB with required components for EthVM.
-    * `bin/mongo.sh bootstrap`
-      * Inserts into MongoDB a dump file with a dataset.
-    * `bin/mongo.sh create-dump`
-      * Creates a MongoDB dump file.
-    * `bin/mongo.sh help`
-      * Print the help information and exit.
 
 * **`kafka.sh`**
 
