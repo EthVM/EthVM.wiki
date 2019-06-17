@@ -2,7 +2,7 @@ In order to develop properly on EthVM, follow the instructions below to install 
 
 ## Have Curl
 
-It is advisable to have [`curl`](https://curl.haxx.se/) installed on your system as the project is using it for downloading  `data-sets` to develop easily the `front-end` without requiring to run full a Ethereum node alongside with Kafka to process data. 
+It is advisable to have [`curl`](https://curl.haxx.se/) installed on your system as the project is using it for downloading  `data-sets` to develop easily the `front-end` without requiring to run full a Ethereum node alongside Kafka to process data. 
 
 Proper instructions can be found on their website.
 
@@ -52,7 +52,6 @@ Also, if you want to have extra entries, you can extend the hosts entries with:
 127.0.0.1  	kafka-schema-registry
 127.0.0.1	kafka-connect
 127.0.0.1	zookeeper
-127.0.0.1  	mongodb
 # ...
 ```
 
