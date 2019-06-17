@@ -58,7 +58,7 @@ Also, if you want to have extra entries, you can extend the hosts entries with:
 We recommend you to take a look on the `docker-compose.yaml` file to see all registered `traefik` entries. Those entries are registered using regular labels like below:
 
 ```
-'traefik.frontend.rule=Host:mongo.ethvm.${DOMAIN}'
+'traefik.frontend.rule=Host:{DOMAIN}'
 ```
 
 ## Next
