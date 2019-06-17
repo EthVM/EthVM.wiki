@@ -1,15 +1,16 @@
-In order to develop on EthVM, there are two possible ways of launching the environment. Choosing one or another will depend on which part you want to focus while developing.
+In order to develop on EthVM, there are two possible ways of launching the environment. Choosing one or another will depend on which part you want to focus on while developing.
 
 Before proceeding, make sure you have the [required dependencies](https://github.com/EthVM/ethvm/wiki/Prerequistes) properly configured. 
 
-Also, take a look on our [CLI scripts](https://github.com/EthVM/ethvm/wiki/EthVM-CLI) as we're going to use it below.
+Also, take a look at our [CLI scripts](https://github.com/EthVM/ethvm/wiki/EthVM-CLI) as we're going to use it below.
 
 ## Simple
 
 This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
 
 * Traefik - For having access to containers using custom internal domains
-* MongoDB - Where we store processed data
+* Timescale - Where we store processed data
+* Pgweb - For inspecting the data in the db - accessible at localhost:8082
 * API - The API to access our processed data
 * Explorer - The explorer where the users can navigate
 
@@ -38,7 +39,7 @@ $ docker-compose logs -f explorer
 Whenever you want to finish your development session, just write the following:
 
 ```sh
-$ ./bin/ethvm.sh docker down
+$ ./bin/docker-run.sh down
 ```
 
 ## Default
@@ -48,7 +49,8 @@ This mode is the regular one you want to use whenever you desire to **improve th
 It will deploy the following docker services:
 
 * Traefik - For having access to containers using custom internal domains
-* MongoDB - Where we store processed data
+* Timescale - Where we store processed data
+* Pgweb - A UI for inspecting the data in the db - accessible at localhost:8082
 * API - The API to access our processed data
 * Explorer - The explorer where we can see processed data
 * Zookeeper - Needed by Kafka to run properly
@@ -56,7 +58,7 @@ It will deploy the following docker services:
 * Kafka Schema Registry - Where Avro entities are stored
 * Kafka Connect - Where we register our custom connectors like our MongoSink, EthTokensList, TokenExchangeRates...
 
-Apart, from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
+Apart from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
 * Lenses - A complete front-end to inspect, edit and measure the Kafka environment.
 
@@ -69,13 +71,13 @@ For starting your session, you can write the following in the terminal:
 
 ```sh
 # in parent ethvm folder
-$ ./bin/docker-run.sh up
+$ ./bin/docker-run.sh up  
 ```
 
 The above command will do the following:
 
 1. Initialize Kafka and registers EthVM topics
-2. Initialize MongoDB and creates collections with required indexes and a simple replica set with only one node
+2. Initialize Timescale and create tables with required indexes and a simple replica set with only one node
 3. Builds the Avro models that are inside `apps/processing/avro` sub-project
 4. Builds the fat JAR connector that is uploaded to `Kafka Connect`
 5. Register into `Kafka Connect` our sinks / sources
@@ -93,7 +95,7 @@ After everything is configured you should obtain a proper environment for develo
 
 On the other hand, the other part you need is to fill your Kafka topics with data. For doing so, right now we are using `EthereumJ` as our main source (but we are working on a Web3 Source, once that is ready proper instructions will appear here!). 
 
-In the meantime, for using `EthereumJ`, make sure you have already have initialized the `git submodules` as it was mentioned in section cloning.
+In the meantime, for using `EthereumJ`, make sure you have already initialized the `git submodules` as was mentioned in section cloning.
 
 Second, you only need to open it in your `IntelliJ` like the following:
 
