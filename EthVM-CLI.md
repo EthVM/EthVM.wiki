@@ -49,8 +49,3 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
 
 <br>
 
-### 
-
-## Next
-
-[Deployment](https://github.com/enKryptIO/ethvm/wiki/Deployment)
