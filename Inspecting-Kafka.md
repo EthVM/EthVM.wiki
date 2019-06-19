@@ -1,6 +1,8 @@
 When you are starting with Kafka, sometimes, it's very "difficult" to understand what's going on below the surface. In our case, what we showcase to the Explorer front-end is the result of processing the Ethereum blockchain with Kafka Streams.
 
-To aid in debugging with this particular part, specially whenever you're working with the **processing** code, we have already have a couple of useful utilities that you can find on the `docker-compose.yml` file. Some of them are the following:
+To aid in debugging with this particular part, specially whenever you're working with the **processing** code, we have already have a couple of useful utilities that you can find on the `docker-compose.yml` file. 
+
+Some of them are the following:
 
 ## Kafka Manager
 
