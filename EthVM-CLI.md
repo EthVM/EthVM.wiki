@@ -31,21 +31,4 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
        * Push (using registered account) a docker container specified in <image> argument or push all registered images. To see a list of known images just print help.
      * `bin/docker-build.sh help`
        * Prints help information.
-
-* **`kafka.sh`**
-
-    Utility to operate with Kafka.
-
-    Possible sub-commands are:
-
-    * `bin/kafka.sh create-topics`
-      * Creates EthVM Kafka topics.
-    * `bin/kafka.sh list-topics`
-      * List current registered Kafka topics.
-    * `bin/kafka.sh reset-topics`
-      * Resets registered Kafka topics to have offset 0.
-    * `bin/kafka.sh help`
-      * Print the help information and exit.
-
 <br>
-
