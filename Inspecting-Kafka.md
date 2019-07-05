@@ -47,7 +47,7 @@ If everything goes well, you can navigate to `http://localhost:9000` and be gree
 
 ## Kafka Connect UI
 
-Kafka Connect plays an important role in order to ingest data and also as well to save data to Postgres/Timescale. With  you can see easily the registered sources and sinks.
+Kafka Connect plays an important role in order to ingest data and also as well to save data to Postgres/Timescale. With it  you can see easily the registered sources and sinks.
 
 ![](https://i.imgur.com/9lkTUn7.png)
 
