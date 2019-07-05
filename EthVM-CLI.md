@@ -10,7 +10,7 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
 
      Possible sub-commands are:
 
-     * `bin/docker-run.sh up [default|simple]`
+     * `bin/docker-run.sh up -m [dev|simple|amarok]`
        * This command will create, start and configure docker containers depending on the environment you want to develop. For more information read [Running EthVM](https://github.com/EthVM/ethvm/wiki/Running-EthVM) page.
      * `bin/docker-run.sh down`
        * This command stops and removes docker containers, networks, images, and volumes. Use it whenever you want to stop developing on the project.
