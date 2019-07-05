@@ -18,7 +18,7 @@ Issue the following command in the terminal:
 
 ```sh
 # In parent ethvm folder
-$ ./bin/docker-run.sh up simple
+$ ./bin/docker-run.sh up --mode simple # (or use shorthand -m instead of --mode)
 ```
 
 The very first time you fire this command, it will start building some needed docker images (so, the boot time will take several minutes, please be patient!).
@@ -42,7 +42,7 @@ Whenever you want to finish your development session, just write the following:
 $ ./bin/docker-run.sh down
 ```
 
-## Default
+## Dev
 
 This mode is the regular one you want to use whenever you desire to **improve the processing engine** (i.e: everything that lies under `apps/processing`). 
 
@@ -60,7 +60,7 @@ It will deploy the following docker services:
 
 Apart from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
-* Lenses - A complete front-end to inspect, edit and measure the Kafka environment.
+* Kafka Manager - A complete front-end to inspect, edit and see graphically a concrete Kafka cluster.
 
 **NOTES**: 
 
