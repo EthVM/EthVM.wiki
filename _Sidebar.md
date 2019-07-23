@@ -7,3 +7,4 @@
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
   - [CLI Tools](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
+- Other: 
