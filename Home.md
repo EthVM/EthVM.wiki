@@ -21,6 +21,9 @@ Main entry points:
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
   - [CLI Tools](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
+- Other:
+  - [How to Generate New Data Set](https://github.com/EthVM/EthVM/wiki/How-to-Generate-New-Data-Set)
+
 
 Sidebar lists all pages.
 
