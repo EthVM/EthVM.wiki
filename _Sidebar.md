@@ -7,4 +7,5 @@
   - [Inspecting Kafka](https://github.com/EthVM/ethvm/wiki/Inspecting-Kafka)
 - Tools:
   - [CLI Tools](https://github.com/EthVM/ethvm/wiki/EthVM-CLI)
-- Other: 
+- Other:
+  - [How to Generate New Data Set](https://github.com/EthVM/EthVM/wiki/How-to-Generate-New-Data-Set)
