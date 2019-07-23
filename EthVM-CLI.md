@@ -32,3 +32,7 @@ This reference describes the syntax of several CLI (Command Line Interface) sub-
      * `bin/docker-build.sh help`
        * Prints help information.
 <br>
+
+## Next
+
+[Other - How to Generate New Data Set](https://github.com/EthVM/EthVM/wiki/How-to-Generate-New-Data-Set)
