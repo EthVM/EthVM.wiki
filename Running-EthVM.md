@@ -2,15 +2,13 @@ In order to develop on EthVM, there are multiple possible ways of launching the 
 
 Before proceeding, make sure you have the [required dependencies](https://github.com/EthVM/ethvm/wiki/Prerequistes) properly installed and configured. Also, make sure your `bin/` scripts are allowed to run (just a simple `chmod +x bin/*` will be enough).
 
+**Note**: If you're using Docker on Mac OS or Windows, as is using a Virtual Machine to run it properly, make sure you have added enough memory to the Docker Engine daemon, the more the merrier, but at least a minimum of `8Gb` is a good choice. Otherwise you will risk to have a crappy development experience.
+
 Below we describe each mode in detail:
 
 * [Simple](#Simple)
 * [Dev](#Dev)
 * [Private](#Private)
-
-## Previous considerations
-
-If you're using Docker on Mac OS or Windows, as is using a Virtual Machine to run it properly, make sure you have added enough memory to the Docker Engine daemon, the more the merrier, but at least a minimum of `8Gb` is a good choice. Otherwise you will risk to have a crappy development experience.
 
 ## Simple
 
