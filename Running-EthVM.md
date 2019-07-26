@@ -12,11 +12,11 @@ Below we describe each mode in detail:
 
 This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K (approx) blocks from Ethereum Ropsten network (we generate that dataset and keep it updated on a daily basis).
 
-Pros:
+**Pros**:
 * Useful to develop front-end.
 * Useful to test how EthVM looks and feels without needing a beefy computer.
 
-Caveats:
+**Caveats**:
 * Real time notifications are disabled. 
 
 The main docker services that are going to be running are:
