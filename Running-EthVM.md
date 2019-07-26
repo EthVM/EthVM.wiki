@@ -1,29 +1,36 @@
-In order to develop on EthVM, there are two possible ways of launching the environment. Choosing one or another will depend on which part you want to focus on while developing.
+In order to develop on EthVM, there are multiple possible ways of launching the environment. Choosing one or another will depend on which part you want to focus on while developing.
 
-Before proceeding, make sure you have the [required dependencies](https://github.com/EthVM/ethvm/wiki/Prerequistes) properly configured. 
+Before proceeding, make sure you have the [required dependencies](https://github.com/EthVM/ethvm/wiki/Prerequistes) properly installed and configured. Also, make sure your `bin/` scripts are allowed to run (just a simple `chmod +x bin/*` will be enough).
 
-Also, take a look at our [CLI scripts](https://github.com/EthVM/ethvm/wiki/EthVM-CLI) as we're going to use it below.
+Below we describe each mode in detail:
 
 ## Simple
 
-This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K blocks from Ethereum Main Net (with the caveat of having the real time notifications absent). It will deploy the following `docker` services:
+This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K (approx) blocks from Ethereum Ropsten network (we generate that dataset and keep it updated on a daily basis).
 
-* Traefik - For having access to containers using custom internal domains
-* Timescale - Where we store processed data
-* Pgweb - For inspecting the data in the db - accessible at localhost:8082
-* API - The API to access our processed data
-* Explorer - The explorer where the users can navigate
+Pros:
+* Useful to develop front-end.
+* Useful to test how EthVM looks and feels without needing a beefy computer.
 
-Issue the following command in the terminal:
+Caveats:
+* Real time notifications are disabled. 
+
+The main docker services that are going to be running are:
+
+* API
+* Explorer
+* Timescale / Postgres
+
+In order to launch this mode, write the following command in the terminal:
 
 ```sh
 # In parent ethvm folder
-$ ./bin/docker-run.sh up --mode simple # (or use shorthand -m instead of --mode)
+$ ./bin/docker-run.sh up --mode simple # (or use shorthand -m like: ./bin/docker-run.sh up -m simple)
 ```
 
-The very first time you fire this command, it will start building some needed docker images (so, the boot time will take several minutes, please be patient!).
+The very first time you fire this command, it will start building some needed docker images so, the boot time will take several minutes, please be patient!.
 
-After a couple of minutes, you can navigate directly to your browser (using your configured domain, by default is `lan`):
+After a couple of minutes and, if everything goes well, you can navigate directly to your browser (using your configured domain, by default is `lan`):
 
 ```sh
 http://ethvm.lan
