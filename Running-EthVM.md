@@ -8,6 +8,10 @@ Below we describe each mode in detail:
 * [Dev](#Dev)
 * [Private](#Private)
 
+## Previous considerations
+
+If you're using Docker on Mac OS or Windows, as is using a Virtual Machine to run it properly, make sure you have added enough memory to the Docker Engine daemon, the more the merrier, but at least a minimum of `8Gb` is a good choice. Otherwise you will risk to have a crappy development experience.
+
 ## Simple
 
 This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K (approx) blocks from Ethereum Ropsten network (we generate that dataset and keep it updated on a daily basis).
@@ -17,10 +21,12 @@ This mode is suitable for **developing mainly the front-end** with a fixed data-
 * Useful to test how EthVM looks and feels without needing a beefy computer.
 
 **Caveats**:
-* Real time notifications are disabled. 
+* Real time notifications are disabled.
+* Data is static. 
 
 The main docker services that are going to be running are:
 
+* Traefik
 * API
 * Explorer
 * Timescale / Postgres
@@ -34,13 +40,14 @@ $ ./bin/docker-run.sh up --mode simple # (or use shorthand -m like: ./bin/docker
 
 The very first time you fire this command, it will start building some needed docker images so, the boot time will take several minutes, please be patient!.
 
-After a couple of minutes and, if everything goes well, you can navigate directly to your browser (using your configured domain, by default is `lan`):
+After a couple of minutes and, if everything goes well, you can navigate directly to your browser:
 
 ```sh
+# You can customize the default domain in .env file
 http://ethvm.lan
 ```
 
-A good idea is to keep track of the logs (so you will detect possible issues):
+A good idea is to keep track of the logs (in order to detect possible issues):
 
 ```sh
 $ docker-compose logs -f api
@@ -57,26 +64,25 @@ $ ./bin/docker-run.sh down
 
 This mode is the regular one you want to use whenever you desire to **improve the processing engine** (i.e: everything that lies under `apps/processing`). 
 
-It will deploy the following docker services:
+By default, it will deploy the following docker services:
 
 * Traefik - For having access to containers using custom internal domains
 * Timescale - Where we store processed data
-* Pgweb - A UI for inspecting the data in the db - accessible at localhost:8082
 * API - The API to access our processed data
 * Explorer - The explorer where we can see processed data
 * Zookeeper - Needed by Kafka to run properly
 * Kafka - Streaming processor
 * Kafka Schema Registry - Where Avro entities are stored
 * Kafka Connect - Where we register our custom connectors like our MongoSink, EthTokensList, TokenExchangeRates...
+* Pgweb - A UI for inspecting the data in the db - accessible at localhost:8082
 
 Apart from previous containers, you have the option to spin up a couple of extra ones with handy utilities for working with Kafka mainly:
 
-* Kafka Manager - A complete front-end to inspect, edit and see graphically a concrete Kafka cluster.
+* Kafka Connect UI - A complete front-end to inspect Kafka Connect sources / sinks.
 
 **NOTES**: 
 
 1. Keep in mind that above container is useful for aiding in development, but not mandatory, so if your are low on resources we recommend you to save CPU and memory by not launching it.
-2. If you're using Docker on Mac OS, make sure you have added enough memory to the Docker Engine daemon (the more the better or at least a minimum of `6Gb`. If you don't do it, you're risking yourself to saturate your machine and `docker` by itself will start shutting down containers).
 
 For starting your session, you can write the following in the terminal:
 
