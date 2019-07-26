@@ -4,6 +4,10 @@ Before proceeding, make sure you have the [required dependencies](https://github
 
 Below we describe each mode in detail:
 
+* [Simple](#Simple)
+* [Dev](#Dev)
+* [Private](#Private)
+
 ## Simple
 
 This mode is suitable for **developing mainly the front-end** with a fixed data-set of the first 130K (approx) blocks from Ethereum Ropsten network (we generate that dataset and keep it updated on a daily basis).
