@@ -6,9 +6,13 @@
 
 Welcome!
 
+# This Wiki is OUTDATED. Most of the project parts that are mentioned have been removed. Please wait until we merge new API/Processor code base in to the repo. 
+
 EthVM is a fully Open Source and fully transparent Blockchain Explorer. We're aiming to provide a better alternative for Ethereum block explorers out there.
 
 In this Wiki you will find useful information related to this project:
+
+
 
 Main entry points:
 
