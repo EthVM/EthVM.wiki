@@ -1,3 +1,5 @@
+# This Wiki is OUTDATED. Most of the project parts that are mentioned have been removed. Please wait until we merge new API/Processor code base in to the repo. 
+
 ## What is EthVM?
 
 EthVM is an open-source blockchain explorer focused mainly on Ethereum (although other networks will be supported) under the SSPL license (a small variation of the GNU Affero License v3) and written in a mixture of different languages (being those TypeScript, Kotlin and Solidity). 
